@@ -88,6 +88,7 @@ describe("running application", () => {
       total: 240000,
     });
   });
+
   test("records actual SDK exceptions and successful traffic independently", async () => {
     const response = await fetch(`${base}/__test__/error`, {
       headers: { "x-run-id": "capture-test" },
